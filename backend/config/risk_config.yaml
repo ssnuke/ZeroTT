@@ -1,0 +1,28 @@
+# Risk Management Configuration
+# CRITICAL: These settings control your risk exposure
+# Review carefully before live trading!
+
+# Position Sizing
+risk_per_trade_pct: 2.0            # Risk per trade as % of capital (RECOMMENDED: 2-5%)
+                                    # WARNING: Current bot uses 40%, which is EXTREMELY AGGRESSIVE
+position_sizing_method: "fixed_percentage"  # Options: fixed_percentage, atr_based, kelly
+
+# Portfolio Risk Limits
+max_portfolio_heat_pct: 10.0       # Maximum total portfolio risk % at any time
+max_concurrent_positions: 3        # Maximum number of concurrent positions
+max_positions_per_symbol: 1        # Maximum positions per symbol
+
+# Loss Limits (Circuit Breakers)
+daily_loss_limit_pct: 5.0          # Stop trading if daily loss exceeds this %
+weekly_loss_limit_pct: 10.0        # Stop trading if weekly loss exceeds this %
+max_drawdown_pct: 15.0             # Maximum drawdown before stopping trading
+
+# Stop-Loss Configuration
+stop_loss_pct: 25.0                # Stop-loss percentage (current bot default)
+use_atr_stop: false                # Use ATR-based dynamic stop-loss
+atr_multiplier: 2.0                # ATR multiplier for stop-loss (if enabled)
+
+# Capital Allocation
+max_capital_per_trade_pct: 40.0    # Maximum capital allocation per trade %
+                                    # NOTE: This is the current bot's allocation
+                                    # Consider reducing to 20-30% for better risk management

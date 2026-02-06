@@ -1,0 +1,76 @@
+# Trading Strategy Configuration
+# This file contains all trading-related parameters
+
+# Paper Trading Mode
+paper_trading: true  # Set to false for live trading (use with caution!)
+initial_capital: 50000.0  # Initial capital in INR
+
+# Trading Hours
+power_hour_start: "14:15"  # Power hour start time (HH:MM)
+power_hour_end: "15:30"    # Power hour end time (HH:MM)
+market_close: "15:30"       # Market close time (HH:MM)
+
+# Expiry Settings
+trade_only_expiry: true     # Trade only on expiry days
+expiry_day: "Thursday"      # Weekly expiry day for indices
+
+# Technical Indicators
+rsi_period: 14              # RSI calculation period
+rsi_overbought: 70.0        # RSI overbought threshold
+rsi_oversold: 30.0          # RSI oversold threshold
+vwap_enabled: true          # Enable VWAP indicator
+
+# Pattern Recognition
+pattern_recognition_enabled: true  # Enable candlestick pattern detection
+min_pattern_strength: 0.6          # Minimum pattern strength (0-1)
+
+# Gamma Blast Detection
+gamma_blast_enabled: true          # Enable gamma blast detection
+gamma_volume_multiplier: 2.0       # Volume spike multiplier for gamma detection
+gamma_price_change_pct: 1.5        # Price change % threshold for gamma blast
+
+# OTM Option Selection
+otm_percentage: 2.0                # OTM percentage from spot price
+gamma_otm_percentage: 3.0          # OTM percentage for gamma mode
+
+# Trailing Stop-Loss
+trailing_stop_enabled: true        # Enable trailing stop-loss
+initial_stop_loss_pct: 25.0        # Initial stop-loss percentage
+trailing_activation_pct: 10.0      # Profit % to activate trailing
+trailing_step_pct: 5.0             # Trailing step percentage
+
+# Capital Compounding
+compounding_enabled: true          # Enable capital compounding
+
+# Multi-Timeframe Analysis
+analysis_timeframes:               # Timeframes for analysis
+  - "1m"
+  - "5m"
+  - "15m"
+
+# Bot Operation Settings
+bot:
+  loop_speed: 5  # seconds between scans
+  hyper_mode: true  # aggressive trading mode
+  force_exit_time: "15:26"  # force close all positions
+  
+# Momentum Stock Scanning
+momentum_stocks:
+  enabled: true
+  scan_interval: 5  # seconds
+  stocks:
+    - symbol: "NSE_EQ|INE101A01026"
+      name: "M&M"
+      enabled: true
+    - symbol: "NSE_EQ|INE752E01010"
+      name: "POWERGRID"
+      enabled: true
+    - symbol: "NSE_EQ|INE002A01018"
+      name: "RELIANCE"
+      enabled: true
+    - symbol: "NSE_EQ|INE081A01020"
+      name: "TATASTEEL"
+      enabled: true
+    - symbol: "NSE_EQ|INE018A01030"
+      name: "L&T"
+      enabled: true

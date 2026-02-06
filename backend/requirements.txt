@@ -1,0 +1,30 @@
+# Core Dependencies
+upstox-python-sdk>=2.4.0
+pandas>=2.2.2
+python-dotenv>=1.0.0
+requests>=2.31.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+websockets>=12.0
+
+
+# Phase 1: Foundation & Reliability
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# Configuration
+pyyaml>=6.0.1
+pydantic>=2.5.0
+
+# Logging
+colorlog>=6.8.0
+
+# PostgreSQL support (optional, for production)
+psycopg2-binary>=2.9.9
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+pytest-asyncio>=0.21.0

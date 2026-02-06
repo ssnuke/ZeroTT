@@ -1,0 +1,57 @@
+# Tradeable Symbols Configuration
+# Define all instruments that the bot can trade
+
+symbols:
+  - name: "NIFTY"
+    instrument_key: "NSE_INDEX|Nifty 50"
+    lot_size: 50
+    tick_size: 0.05
+    enabled: true
+    is_index: true
+    
+  - name: "BANKNIFTY"
+    instrument_key: "NSE_INDEX|Nifty Bank"
+    lot_size: 25
+    tick_size: 0.05
+    enabled: true
+    is_index: true
+    
+  - name: "FINNIFTY"
+    instrument_key: "NSE_INDEX|Nifty Fin Service"
+    lot_size: 40
+    tick_size: 0.05
+    enabled: true
+    is_index: true
+    
+  - name: "MIDCPNIFTY"
+    instrument_key: "NSE_INDEX|NIFTY MID SELECT"
+    lot_size: 75
+    tick_size: 0.05
+    enabled: true
+    is_index: true
+    
+  - name: "SENSEX"
+    instrument_key: "BSE_INDEX|SENSEX"
+    lot_size: 10
+    tick_size: 0.05
+    enabled: false
+
+# Symbol Display Names (for logging and UI)
+symbol_names:
+  "NSE_EQ|INE101A01026": "M&M"
+  "NSE_EQ|INE752E01010": "POWERGRID"
+  "NSE_EQ|INE002A01018": "RELIANCE"
+  "NSE_EQ|INE081A01020": "TATASTEEL"
+  "NSE_EQ|INE018A01030": "L&T"
+  "NSE_INDEX|Nifty 50": "NIFTY 50"
+  "NSE_INDEX|Nifty Bank": "BANKNIFTY"
+  "NSE_INDEX|Nifty Fin Service": "FINNIFTY"
+  "NSE_INDEX|NIFTY MID SELECT": "MIDCAP"
+  "BSE_INDEX|SENSEX": "SENSEX"  # Disabled by default, enable if needed
+
+# Notes:
+# - instrument_key format: EXCHANGE|SYMBOL
+# - lot_size: Number of units per lot for options
+# - tick_size: Minimum price movement
+# - enabled: Set to false to disable trading for a symbol
+# - is_index: true for indices, false for individual stocks
